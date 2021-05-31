@@ -1,4 +1,4 @@
-Se sua BlueR apresentou tela branca, tentei o seguintes passos:
+Se sua BlueR apresentou tela branca, tente o seguintes passos:
 ### Verifique se o display está em contato com a carcaça. Se estiver, utilize parafusos de nylon e adicione arruelas de nylon ou borracha entre o display e a carcaça. Isso deve resolver, caso contrário siga para o próximo item.
 ![](https://github.com/ericserafim/Two-Tress-Bluer-FAQ/blob/main/assets/Display_1.jpg)
 
